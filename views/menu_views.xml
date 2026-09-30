@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="menu_grass_roll_root"
+              name="Grass Rolls"
+              sequence="40"
+              web_icon="grass_roll_management,static/description/icon.png"/>
+
+    <menuitem id="menu_grass_roll_sub"
+              name="Grass Rolls"
+              parent="menu_grass_roll_root"
+              sequence="10"/>
+
+    <menuitem id="menu_grass_roll_all"
+              name="All Rolls"
+              parent="menu_grass_roll_sub"
+              action="action_grass_roll"
+              sequence="10"/>
+
+    <menuitem id="menu_grass_roll_open"
+              name="Open Rolls"
+              parent="menu_grass_roll_sub"
+              action="action_grass_roll_open"
+              sequence="20"/>
+
+    <menuitem id="menu_grass_cut_history"
+              name="Cut History"
+              parent="menu_grass_roll_sub"
+              action="action_grass_cut_line"
+              sequence="30"/>
+
+    <menuitem id="menu_grass_receive_rolls"
+              name="Receive Rolls"
+              parent="menu_grass_roll_sub"
+              action="action_roll_receive_wizard"
+              sequence="40"/>
+
+    <menuitem id="menu_grass_register_cut"
+              name="Register Cut"
+              parent="menu_grass_roll_sub"
+              action="action_roll_cut_wizard"
+              sequence="50"/>
+
+</odoo>

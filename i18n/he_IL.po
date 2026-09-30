@@ -1,0 +1,29 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* grass_roll_management
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Language: he_IL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_order_form_inherit_area
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_cut_length
+msgid "Cut Length (m)"
+msgstr "אורך חיתוך (מ')"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_order_form_inherit_area
+msgid "Grass Width (m)"
+msgstr "רוחב דשא (מ')"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_order_form_inherit_area
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_area
+msgid "Area (sqm)"
+msgstr "שטח (מ״ר)"

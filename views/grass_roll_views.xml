@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_grass_roll_tree" model="ir.ui.view">
+        <field name="name">grass.roll.list</field>
+        <field name="model">grass.roll</field>
+        <field name="arch" type="xml">
+            <list decoration-danger="state == 'scrapped'"
+                  decoration-muted="state == 'finished'"
+                  decoration-warning="remaining_pct &lt; 20 and state == 'open'">
+                <field name="name"/>
+                <field name="product_tmpl_id"/>
+                <field name="product_id"/>
+                <field name="width" string="Width (m)"/>
+                <field name="original_length" sum="Total Original (m)"/>
+                <field name="remaining_length" sum="Total Remaining (m)"/>
+                <field name="remaining_pct" widget="progressbar"/>
+                <field name="warehouse_id" optional="show"/>
+                <field name="cut_count"/>
+                <field name="total_cut_length" optional="show" sum="Total Cut (m)"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'open'"
+                       decoration-danger="state == 'scrapped'"
+                       decoration-info="state == 'finished'"/>
+                <field name="barcode" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_grass_roll_form" model="ir.ui.view">
+        <field name="name">grass.roll.form</field>
+        <field name="model">grass.roll</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_finish" type="object"
+                            string="Mark Finished"
+                            class="btn-primary"
+                            invisible="state != 'open'"/>
+                    <button name="action_scrap" type="object"
+                            string="Scrap Roll"
+                            class="btn-warning"
+                            invisible="state == 'scrapped'"/>
+                    <button name="action_reopen" type="object"
+                            string="Reopen"
+                            class="btn-secondary"
+                            invisible="state == 'open'"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="open,finished,scrapped"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                    </div>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" readonly="1"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group string="Product">
+                            <field name="product_tmpl_id"/>
+                            <field name="product_id"/>
+                            <field name="width"/>
+                            <field name="barcode"/>
+                        </group>
+                        <group string="Length">
+                            <field name="original_length"/>
+                            <field name="remaining_length"/>
+                            <field name="remaining_pct" widget="progressbar"/>
+                            <field name="total_cut_length"/>
+                            <field name="min_usable_length"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Location">
+                            <field name="warehouse_id"/>
+                            <field name="location_id"/>
+                            <field name="lot_id"/>
+                        </group>
+                        <group string="Other">
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="notes"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Cut History" name="cuts">
+                            <field name="cut_line_ids" readonly="1">
+                                <list>
+                                    <field name="cut_date"/>
+                                    <field name="cut_length"/>
+                                    <field name="calculated_area"/>
+                                    <field name="remaining_before"/>
+                                    <field name="remaining_after"/>
+                                    <field name="sale_order_id"/>
+                                    <field name="partner_id"/>
+                                    <field name="cut_by"/>
+                                    <field name="notes"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_grass_roll_kanban" model="ir.ui.view">
+        <field name="name">grass.roll.kanban</field>
+        <field name="model">grass.roll</field>
+        <field name="arch" type="xml">
+            <kanban default_group_by="state">
+                <field name="name"/>
+                <field name="product_id"/>
+                <field name="width"/>
+                <field name="remaining_length"/>
+                <field name="original_length"/>
+                <field name="remaining_pct"/>
+                <field name="state"/>
+                <templates>
+                    <t t-name="card">
+                        <div class="oe_kanban_details">
+                            <strong><field name="name"/></strong>
+                            <div><field name="product_id"/></div>
+                            <div>Width: <field name="width"/>m</div>
+                            <div>
+                                Remaining: <field name="remaining_length"/>m
+                                / <field name="original_length"/>m
+                            </div>
+                            <field name="remaining_pct" widget="progressbar"/>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="view_grass_roll_search" model="ir.ui.view">
+        <field name="name">grass.roll.search</field>
+        <field name="model">grass.roll</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="barcode"/>
+                <field name="product_tmpl_id"/>
+                <field name="product_id"/>
+                <separator/>
+                <filter name="open" string="Open" domain="[('state', '=', 'open')]"/>
+                <filter name="finished" string="Finished" domain="[('state', '=', 'finished')]"/>
+                <filter name="scrapped" string="Scrapped" domain="[('state', '=', 'scrapped')]"/>
+                <separator/>
+                <filter name="low_remaining" string="Low (&lt; 5m)"
+                        domain="[('remaining_length', '&lt;', 5), ('state', '=', 'open')]"/>
+                <separator/>
+                
+                    <filter name="group_product" string="Grass Type"
+                            context="{'group_by': 'product_tmpl_id'}"/>
+                    <filter name="group_variant" string="Variant"
+                            context="{'group_by': 'product_id'}"/>
+                    <filter name="group_state" string="Status"
+                            context="{'group_by': 'state'}"/>
+                    <filter name="group_warehouse" string="Warehouse"
+                            context="{'group_by': 'warehouse_id'}"/>
+                    <filter name="group_width" string="Width"
+                            context="{'group_by': 'width'}"/>
+                
+            </search>
+        </field>
+    </record>
+
+    <record id="action_grass_roll" model="ir.actions.act_window">
+        <field name="name">Grass Rolls</field>
+        <field name="res_model">grass.roll</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="search_view_id" ref="view_grass_roll_search"/>
+        <field name="context">{'search_default_open': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No grass rolls yet
+            </p>
+            <p>
+                Use the "Receive Rolls" button or create rolls manually.
+            </p>
+        </field>
+    </record>
+
+    <record id="action_grass_roll_open" model="ir.actions.act_window">
+        <field name="name">Open Rolls</field>
+        <field name="res_model">grass.roll</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="domain">[('state', '=', 'open')]</field>
+        <field name="search_view_id" ref="view_grass_roll_search"/>
+    </record>
+
+</odoo>

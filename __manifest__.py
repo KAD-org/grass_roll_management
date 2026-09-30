@@ -1,0 +1,31 @@
+{
+    'name': 'Grass Roll Management',
+    'version': '19.0.1.2.1',
+    'category': 'Inventory',
+    'summary': 'Track artificial grass rolls, cuts, and remaining length',
+    'depends': [
+        'sale_management',
+        'stock',
+        'product',
+        'point_of_sale',
+    ],
+    'data': [
+        'security/grass_roll_security.xml',
+        'security/ir.model.access.csv',
+        'data/ir_sequence_data.xml',
+        'data/product_attribute_data.xml',
+        'data/uom_data.xml',
+        'views/grass_cut_line_views.xml',
+        'views/grass_roll_views.xml',
+        'views/sale_order_views.xml',
+        'wizard/roll_receive_wizard_views.xml',
+        'wizard/roll_cut_wizard_views.xml',
+        'views/menu_views.xml',
+    ],
+    'images': [
+        'static/description/icon.png',
+    ],
+    'installable': True,
+    'application': True,
+    'license': 'LGPL-3',
+}

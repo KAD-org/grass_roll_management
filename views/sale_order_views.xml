@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_order_form_inherit_area" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.area.odoo19</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+
+        <field name="arch" type="xml">
+
+            <!-- Flag used by list column_invisible -->
+            <xpath expr="//field[@name='order_line']" position="before">
+                <field name="has_grass_line" invisible="1"/>
+            </xpath>
+
+            <xpath
+                expr="//field[@name='order_line']/list/field[@name='product_uom_qty']"
+                position="before"
+            >
+                <field
+                    name="is_grass_product"
+                    column_invisible="1"
+                />
+
+                <!-- Only clutter the line table when the order has grass. -->
+                <field
+                    name="grass_cut_length"
+                    string="Cut Length (m)"
+                    column_invisible="not parent.has_grass_line"
+                    decoration-info="is_grass_product"
+                />
+
+                <field
+                    name="grass_width"
+                    string="Grass Width (m)"
+                    readonly="1"
+                    column_invisible="not parent.has_grass_line"
+                    decoration-info="is_grass_product"
+                />
+
+                <field
+                    name="grass_area"
+                    string="Area (sqm)"
+                    readonly="1"
+                    column_invisible="not parent.has_grass_line"
+                    decoration-info="is_grass_product"
+                />
+            </xpath>
+
+            <xpath
+                expr="//field[@name='order_line']/form//div[@name='ordered_qty']"
+                position="after"
+            >
+                <field
+                    name="is_grass_product"
+                    invisible="1"
+                />
+
+                <field
+                    name="grass_cut_length"
+                    string="Cut Length (m)"
+                    invisible="not is_grass_product"
+                />
+
+                <field
+                    name="grass_width"
+                    string="Grass Width (m)"
+                    readonly="1"
+                    invisible="not is_grass_product"
+                />
+
+                <field
+                    name="grass_area"
+                    string="Area (sqm)"
+                    readonly="1"
+                    invisible="not is_grass_product"
+                />
+            </xpath>
+
+        </field>
+    </record>
+
+</odoo>

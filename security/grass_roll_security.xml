@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="group_grass_roll_user" model="res.groups">
+        <field name="name">Grass Roll User</field>
+        <field name="implied_ids" eval="[(4, ref('stock.group_stock_user'))]"/>
+    </record>
+
+    <record id="group_grass_roll_manager" model="res.groups">
+        <field name="name">Grass Roll Manager</field>
+        <field name="implied_ids" eval="[(4, ref('group_grass_roll_user'))]"/>
+    </record>
+</odoo>

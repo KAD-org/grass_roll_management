@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="uom_running_meter" model="uom.uom">
+            <field name="name">Running Meter</field>
+            <field name="relative_uom_id" ref="uom.product_uom_meter"/>
+            <field name="relative_factor" eval="1.0"/>
+        </record>
+    </data>
+</odoo>

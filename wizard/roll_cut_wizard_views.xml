@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_roll_cut_wizard_form" model="ir.ui.view">
+        <field name="name">grass.roll.cut.wizard.form</field>
+        <field name="model">grass.roll.cut.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <group string="Roll">
+                        <field name="roll_id"/>
+                        <field name="product_id"/>
+                        <field name="width"/>
+                        <field name="remaining_length"/>
+                    </group>
+                    <group string="Cut">
+                        <field name="cut_length"/>
+                        <field name="calculated_area"/>
+                    </group>
+                </group>
+                <group>
+                    <group string="Reference (optional)">
+                        <field name="partner_id"/>
+                        <field name="sale_order_id"/>
+                        <field name="pos_order_id"/>
+                    </group>
+                    <group string="Notes">
+                        <field name="notes"/>
+                    </group>
+                </group>
+                <footer>
+                    <button name="action_confirm_cut" type="object"
+                            string="Confirm Cut" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_roll_cut_wizard" model="ir.actions.act_window">
+        <field name="name">Register Cut</field>
+        <field name="res_model">grass.roll.cut.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+</odoo>

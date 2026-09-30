@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_roll_receive_wizard_form" model="ir.ui.view">
+        <field name="name">grass.roll.receive.wizard.form</field>
+        <field name="model">grass.roll.receive.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <group>
+                        <field name="product_id"/>
+                        <field name="product_tmpl_id" readonly="1"/>
+                        <field name="width"/>
+                    </group>
+                    <group>
+                        <field name="roll_length"/>
+                        <field name="quantity"/>
+                        <field name="warehouse_id"/>
+                        <field name="location_id"/>
+                    </group>
+                </group>
+                <footer>
+                    <button name="action_create_rolls" type="object"
+                            string="Create Rolls" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_roll_receive_wizard" model="ir.actions.act_window">
+        <field name="name">Receive Grass Rolls</field>
+        <field name="res_model">grass.roll.receive.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+</odoo>

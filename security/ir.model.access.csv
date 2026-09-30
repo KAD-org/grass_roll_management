@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_grass_roll_user,grass.roll.user,model_grass_roll,group_grass_roll_user,1,1,1,0
+access_grass_roll_manager,grass.roll.manager,model_grass_roll,group_grass_roll_manager,1,1,1,1
+access_grass_cut_line_user,grass.cut.line.user,model_grass_cut_line,group_grass_roll_user,1,0,1,0
+access_grass_cut_line_manager,grass.cut.line.manager,model_grass_cut_line,group_grass_roll_manager,1,1,1,0
+access_grass_roll_receive_wizard,grass.roll.receive.wizard,model_grass_roll_receive_wizard,group_grass_roll_user,1,1,1,0
+access_grass_roll_cut_wizard,grass.roll.cut.wizard,model_grass_roll_cut_wizard,group_grass_roll_user,1,1,1,0
+access_grass_roll_public,grass.roll.public,model_grass_roll,base.group_user,1,1,0,0
+access_grass_cut_line_public,grass.cut.line.public,model_grass_cut_line,base.group_user,1,1,1,0

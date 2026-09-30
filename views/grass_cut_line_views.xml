@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_grass_cut_line_list" model="ir.ui.view">
+        <field name="name">grass.cut.line.list</field>
+        <field name="model">grass.cut.line</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0">
+                <field name="cut_date"/>
+                <field name="roll_name"/>
+                <field name="product_id"/>
+                <field name="width"/>
+                <field name="cut_length"/>
+                <field name="calculated_area"/>
+                <field name="remaining_before"/>
+                <field name="remaining_after"/>
+                <field name="sale_order_id"/>
+                <field name="partner_id"/>
+                <field name="cut_by"/>
+                <field name="notes" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_grass_cut_line_form" model="ir.ui.view">
+        <field name="name">grass.cut.line.form</field>
+        <field name="model">grass.cut.line</field>
+        <field name="arch" type="xml">
+            <form create="0">
+                <sheet>
+                    <group>
+                        <group string="Cut Details">
+                            <field name="roll_id"/>
+                            <field name="product_id"/>
+                            <field name="width"/>
+                            <field name="cut_length"/>
+                            <field name="calculated_area"/>
+                        </group>
+                        <group string="Roll Impact">
+                            <field name="remaining_before"/>
+                            <field name="remaining_after"/>
+                        </group>
+                    </group>
+
+                    <group>
+                        <group string="Sale">
+                            <field name="sale_order_id"/>
+                            <field name="sale_order_line_id"/>
+                            <field name="partner_id"/>
+                        </group>
+                        <group string="Audit">
+                            <field name="cut_by"/>
+                            <field name="cut_date"/>
+                            <field name="location_id"/>
+                        </group>
+                    </group>
+
+                    <group>
+                        <field name="notes"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_grass_cut_line_search" model="ir.ui.view">
+        <field name="name">grass.cut.line.search</field>
+        <field name="model">grass.cut.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="roll_id"/>
+                <field name="sale_order_id"/>
+                <field name="partner_id"/>
+                <field name="product_id"/>
+                <field name="cut_by"/>
+
+                <separator/>
+
+                
+                    <filter name="group_roll"
+                            string="Roll"
+                            context="{'group_by': 'roll_id'}"/>
+
+                    <filter name="group_product"
+                            string="Variant"
+                            context="{'group_by': 'product_id'}"/>
+
+                    <filter name="group_customer"
+                            string="Customer"
+                            context="{'group_by': 'partner_id'}"/>
+
+                    <filter name="group_user"
+                            string="Cut By"
+                            context="{'group_by': 'cut_by'}"/>
+
+                    <filter name="group_date"
+                            string="Date"
+                            context="{'group_by': 'cut_date:day'}"/>
+                
+            </search>
+        </field>
+    </record>
+
+    <record id="action_grass_cut_line" model="ir.actions.act_window">
+        <field name="name">Cut History</field>
+        <field name="res_model">grass.cut.line</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_grass_cut_line_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                No cuts recorded yet
+            </p>
+        </field>
+    </record>
+
+</odoo>
