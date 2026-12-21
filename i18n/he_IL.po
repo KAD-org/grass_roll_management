@@ -14,6 +14,8 @@ msgstr ""
 #. module: grass_roll_management
 #: model_terms:ir.ui.view,arch_db:grass_roll_management.view_order_form_inherit_area
 #: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_cut_length
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__cut_length
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__cut_length
 msgid "Cut Length (m)"
 msgstr "אורך חיתוך (מ')"
 
@@ -25,5 +27,610 @@ msgstr "רוחב דשא (מ')"
 #. module: grass_roll_management
 #: model_terms:ir.ui.view,arch_db:grass_roll_management.view_order_form_inherit_area
 #: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_area
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__calculated_area
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__calculated_area
 msgid "Area (sqm)"
 msgstr "שטח (מ״ר)"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__remaining_after
+msgid "After Cut (m)"
+msgstr "אחרי חיתוך (מ')"
+
+#. module: grass_roll_management
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_roll_all
+msgid "All Rolls"
+msgstr "כל הגלילים"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_roll_id
+msgid "Assigned Roll"
+msgstr "גליל משויך"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_form
+msgid "Audit"
+msgstr "ביקורת"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__barcode
+msgid "Barcode"
+msgstr "ברקוד"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__remaining_before
+msgid "Before Cut (m)"
+msgstr "לפני חיתוך (מ')"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_receive_wizard_form
+msgid "Cancel"
+msgstr "ביטול"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Cannot reopen roll %s with 0 remaining length."
+msgstr "לא ניתן לפתוח מחדש את גליל %s כשהאורך הנותר הוא 0."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__company_id
+msgid "Company"
+msgstr "חברה"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+msgid "Confirm Cut"
+msgstr "אשר חיתוך"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_receive_wizard_form
+msgid "Create Rolls"
+msgstr "צור גלילים"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__partner_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_search
+msgid "Customer"
+msgstr "לקוח"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__partner_id
+msgid "Customer (optional)"
+msgstr "לקוח (אופציונלי)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+msgid "Cut"
+msgstr "חיתוך"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__cut_by
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_search
+msgid "Cut By"
+msgstr "נחתך על ידי"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_cut_confirmed
+msgid "Cut Confirmed"
+msgstr "החיתוך אושר"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__cut_date
+msgid "Cut Date"
+msgstr "תאריך חיתוך"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_form
+msgid "Cut Details"
+msgstr "פרטי חיתוך"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__cut_line_ids
+#: model:ir.actions.act_window,name:grass_roll_management.action_grass_cut_line
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_cut_history
+msgid "Cut History"
+msgstr "היסטוריית חיתוכים"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Cut length must be a positive number."
+msgstr "אורך החיתוך חייב להיות מספר חיובי."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/wizard/roll_cut_wizard.py:0
+msgid "Cut length must be positive."
+msgstr "אורך החיתוך חייב להיות חיובי."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_cut_line_id
+msgid "Cut Record"
+msgstr "רשומת חיתוך"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_cut_line.py:0
+msgid "Cut records cannot be deleted. They are part of the audit trail."
+msgstr "לא ניתן למחוק רשומות חיתוך. הן חלק מתיעוד הביקורת."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__cut_count
+msgid "Cuts"
+msgstr "חיתוכים"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_search
+msgid "Date"
+msgstr "תאריך"
+
+#. module: grass_roll_management
+#: model:ir.model.fields.selection,name:grass_roll_management.selection__grass_roll__state__finished
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Finished"
+msgstr "גמור"
+
+#. module: grass_roll_management
+#: model:ir.model,name:grass_roll_management.model_grass_roll
+msgid "Grass Roll"
+msgstr "גליל דשא"
+
+#. module: grass_roll_management
+#: model:ir.model,name:grass_roll_management.model_grass_cut_line
+msgid "Grass Roll Cut Record"
+msgstr "רשומת חיתוך גליל דשא"
+
+#. module: grass_roll_management
+#: model:ir.module.module,shortdesc:base.module_grass_roll_management
+msgid "Grass Roll Management"
+msgstr "ניהול גלילי דשא"
+
+#. module: grass_roll_management
+#: model:res.groups,name:grass_roll_management.group_grass_roll_manager
+msgid "Grass Roll Manager"
+msgstr "מנהל גלילי דשא"
+
+#. module: grass_roll_management
+#: model:res.groups,name:grass_roll_management.group_grass_roll_user
+msgid "Grass Roll User"
+msgstr "משתמש גלילי דשא"
+
+#. module: grass_roll_management
+#: model:ir.actions.act_window,name:grass_roll_management.action_grass_roll
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_roll_root
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_roll_sub
+msgid "Grass Rolls"
+msgstr "גלילי דשא"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__product_tmpl_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__product_tmpl_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__product_tmpl_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Grass Type"
+msgstr "סוג דשא"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order__has_grass_line
+msgid "Has Grass Line"
+msgstr "כולל שורת דשא"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__is_grass_product
+msgid "Is Grass Product"
+msgstr "מוצר דשא"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Length"
+msgstr "אורך"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__roll_length
+msgid "Length per Roll (m)"
+msgstr "אורך לגליל (מ')"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__location_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__location_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__location_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Location"
+msgstr "מיקום"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__lot_id
+msgid "Lot/Serial"
+msgstr "אצווה/מספר סידורי"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Low (< 5m)"
+msgstr "נמוך (< 5 מ')"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_kanban
+msgid "m"
+msgstr "מ'"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_kanban
+msgid "m /"
+msgstr "מ' /"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Manual remaining length change: %.2f to %.2f by %s"
+msgstr "שינוי ידני של האורך הנותר: מ-%.2f ל-%.2f על ידי %s"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Mark Finished"
+msgstr "סמן כגמור"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__min_usable_length
+msgid "Min Usable Length (m)"
+msgstr "אורך שמיש מינימלי (מ')"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "New"
+msgstr "חדש"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/sale_order_line.py:0
+msgid "No available grass roll found for %s with at least %.2f meters remaining."
+msgstr "לא נמצא גליל דשא זמין עבור %s עם לפחות %.2f מטרים נותרים."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/sale_order_line.py:0
+msgid "No roll assigned for grass product %s."
+msgstr "לא שויך גליל למוצר הדשא %s."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__notes
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__notes
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__notes
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+msgid "Notes"
+msgstr "הערות"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__quantity
+msgid "Number of Rolls"
+msgstr "מספר גלילים"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/wizard/roll_receive_wizard.py:0
+msgid "Number of rolls must be at least 1."
+msgstr "מספר הגלילים חייב להיות לפחות 1."
+
+#. module: grass_roll_management
+#: model:ir.model.fields.selection,name:grass_roll_management.selection__grass_roll__state__open
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Open"
+msgstr "פתוח"
+
+#. module: grass_roll_management
+#: model:ir.actions.act_window,name:grass_roll_management.action_grass_roll_open
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_roll_open
+msgid "Open Rolls"
+msgstr "גלילים פתוחים"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__original_length
+msgid "Original Length (m)"
+msgstr "אורך מקורי (מ')"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Other"
+msgstr "אחר"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_pending_quotation_length
+msgid "Pending Quotations (m)"
+msgstr "בהצעות מחיר ממתינות (מ')"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_physical_available_length
+msgid "Physical Available (m)"
+msgstr "זמין פיזית (מ')"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/sale_order_line.py:0
+msgid "Please enter a cut length for grass product %s."
+msgstr "יש להזין אורך חיתוך עבור מוצר הדשא %s."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/wizard/roll_cut_wizard.py:0
+msgid "Please select a roll."
+msgstr "יש לבחור גליל."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__pos_order_id
+msgid "POS Order (optional)"
+msgstr "הזמנת קופה (אופציונלי)"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_practical_available_length
+msgid "Practical Available (m)"
+msgstr "זמין בפועל (מ')"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Product"
+msgstr "מוצר"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__product_id
+msgid "Product Variant (Type + Width)"
+msgstr "וריאנט מוצר (סוג + רוחב)"
+
+#. module: grass_roll_management
+#: model:ir.actions.act_window,name:grass_roll_management.action_roll_receive_wizard
+msgid "Receive Grass Rolls"
+msgstr "קליטת גלילי דשא"
+
+#. module: grass_roll_management
+#: model:ir.model,name:grass_roll_management.model_grass_roll_receive_wizard
+msgid "Receive Grass Rolls Wizard"
+msgstr "אשף קליטת גלילי דשא"
+
+#. module: grass_roll_management
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_receive_rolls
+msgid "Receive Rolls"
+msgstr "קליטת גלילים"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+msgid "Reference (optional)"
+msgstr "אסמכתא (אופציונלי)"
+
+#. module: grass_roll_management
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_register_cut
+#: model:ir.actions.act_window,name:grass_roll_management.action_roll_cut_wizard
+msgid "Register Cut"
+msgstr "רישום חיתוך"
+
+#. module: grass_roll_management
+#: model:ir.model,name:grass_roll_management.model_grass_roll_cut_wizard
+msgid "Register Grass Roll Cut"
+msgstr "רישום חיתוך גליל דשא"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__remaining_pct
+msgid "Remaining %"
+msgstr "% נותר"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__remaining_length
+msgid "Remaining (m)"
+msgstr "נותר (מ')"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__remaining_length
+msgid "Remaining Length (m)"
+msgstr "אורך נותר (מ')"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_kanban
+msgid "Remaining:"
+msgstr "נותר:"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Reopen"
+msgstr "פתח מחדש"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__roll_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__roll_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_search
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+msgid "Roll"
+msgstr "גליל"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+#: code:addons/grass_roll_management/wizard/roll_cut_wizard.py:0
+msgid "Roll %s has only %.2f m remaining. Cannot cut %.2f m."
+msgstr "בגליל %s נותרו רק %.2f מ'. לא ניתן לחתוך %.2f מ'."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll %s is already scrapped."
+msgstr "גליל %s כבר נגרע."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll %s is not open for cutting (status: %s)."
+msgstr "גליל %s אינו פתוח לחיתוך (סטטוס: %s)."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll %s: remaining length (%.2f) cannot exceed original length (%.2f)."
+msgstr "גליל %s: האורך הנותר (%.2f) לא יכול לעלות על האורך המקורי (%.2f)."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll %s: remaining length cannot be negative."
+msgstr "גליל %s: האורך הנותר לא יכול להיות שלילי."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll auto-finished. Remaining: %.2f m (below min usable: %.2f m)"
+msgstr "הגליל סומן כגמור אוטומטית. נותר: %.2f מ' (מתחת למינימום השמיש: %.2f מ')"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_form
+msgid "Roll Impact"
+msgstr "השפעה על הגליל"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/wizard/roll_receive_wizard.py:0
+msgid "Roll length must be positive."
+msgstr "אורך הגליל חייב להיות חיובי."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll marked as finished."
+msgstr "הגליל סומן כגמור."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__roll_name
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__name
+msgid "Roll Number"
+msgstr "מספר גליל"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll reopened."
+msgstr "הגליל נפתח מחדש."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll scrapped. Remaining length: %.2f m"
+msgstr "הגליל נגרע. אורך נותר: %.2f מ'"
+
+#. module: grass_roll_management
+#: model:uom.uom,name:grass_roll_management.uom_running_meter
+msgid "Running Meter"
+msgstr "מטר רץ"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_form
+msgid "Sale"
+msgstr "מכירה"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__sale_order_id
+msgid "Sale Order"
+msgstr "הזמנת לקוח"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__sale_order_id
+msgid "Sale Order (optional)"
+msgstr "הזמנת לקוח (אופציונלי)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Scrap Roll"
+msgstr "גריעת גליל"
+
+#. module: grass_roll_management
+#: model:ir.model.fields.selection,name:grass_roll_management.selection__grass_roll__state__scrapped
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Scrapped"
+msgstr "נגרע"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__sale_order_line_id
+msgid "SO Line"
+msgstr "שורת הזמנה"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__state
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Status"
+msgstr "סטטוס"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_suggested_roll_ids
+msgid "Suggested Rolls"
+msgstr "גלילים מוצעים"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__total_cut_length
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_tree
+msgid "Total Cut (m)"
+msgstr "סה\"כ נחתך (מ')"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_tree
+msgid "Total Original (m)"
+msgstr "סה\"כ מקורי (מ')"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_tree
+msgid "Total Remaining (m)"
+msgstr "סה\"כ נותר (מ')"
+
+#. module: grass_roll_management
+#: model:ir.module.module,summary:base.module_grass_roll_management
+msgid "Track artificial grass rolls, cuts, and remaining length"
+msgstr "מעקב אחר גלילי דשא סינתטי, חיתוכים ואורך נותר"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__product_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__product_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_search
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Variant"
+msgstr "וריאנט"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__product_id
+msgid "Variant (Type + Width)"
+msgstr "וריאנט (סוג + רוחב)"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Variant mismatch! SO line: %s, Roll: %s"
+msgstr "אי התאמה בווריאנט! שורת הזמנה: %s, גליל: %s"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__warehouse_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__warehouse_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Warehouse"
+msgstr "מחסן"
+
+#. module: grass_roll_management
+#: model:product.attribute,name:grass_roll_management.product_attribute_width
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Width"
+msgstr "רוחב"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__width
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__width
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_width
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__width
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__width
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_tree
+msgid "Width (m)"
+msgstr "רוחב (מ')"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/wizard/roll_receive_wizard.py:0
+msgid "Width must be positive."
+msgstr "הרוחב חייב להיות חיובי."
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_kanban
+msgid "Width:"
+msgstr "רוחב:"

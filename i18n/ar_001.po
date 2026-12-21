@@ -14,6 +14,8 @@ msgstr ""
 #. module: grass_roll_management
 #: model_terms:ir.ui.view,arch_db:grass_roll_management.view_order_form_inherit_area
 #: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_cut_length
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__cut_length
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__cut_length
 msgid "Cut Length (m)"
 msgstr "طول القص (م)"
 
@@ -25,5 +27,610 @@ msgstr "عرض العشب (م)"
 #. module: grass_roll_management
 #: model_terms:ir.ui.view,arch_db:grass_roll_management.view_order_form_inherit_area
 #: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_area
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__calculated_area
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__calculated_area
 msgid "Area (sqm)"
 msgstr "المساحة (م²)"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__remaining_after
+msgid "After Cut (m)"
+msgstr "بعد القص (م)"
+
+#. module: grass_roll_management
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_roll_all
+msgid "All Rolls"
+msgstr "جميع اللفائف"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_roll_id
+msgid "Assigned Roll"
+msgstr "اللفافة المعيّنة"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_form
+msgid "Audit"
+msgstr "التدقيق"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__barcode
+msgid "Barcode"
+msgstr "الباركود"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__remaining_before
+msgid "Before Cut (m)"
+msgstr "قبل القص (م)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_receive_wizard_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Cannot reopen roll %s with 0 remaining length."
+msgstr "لا يمكن إعادة فتح اللفافة %s والطول المتبقي 0."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+msgid "Confirm Cut"
+msgstr "تأكيد القص"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_receive_wizard_form
+msgid "Create Rolls"
+msgstr "إنشاء اللفائف"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__partner_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_search
+msgid "Customer"
+msgstr "العميل"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__partner_id
+msgid "Customer (optional)"
+msgstr "العميل (اختياري)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+msgid "Cut"
+msgstr "قص"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__cut_by
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_search
+msgid "Cut By"
+msgstr "قُص بواسطة"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_cut_confirmed
+msgid "Cut Confirmed"
+msgstr "تم تأكيد القص"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__cut_date
+msgid "Cut Date"
+msgstr "تاريخ القص"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_form
+msgid "Cut Details"
+msgstr "تفاصيل القص"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__cut_line_ids
+#: model:ir.actions.act_window,name:grass_roll_management.action_grass_cut_line
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_cut_history
+msgid "Cut History"
+msgstr "سجل القص"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Cut length must be a positive number."
+msgstr "يجب أن يكون طول القص رقمًا موجبًا."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/wizard/roll_cut_wizard.py:0
+msgid "Cut length must be positive."
+msgstr "يجب أن يكون طول القص موجبًا."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_cut_line_id
+msgid "Cut Record"
+msgstr "سجل القص"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_cut_line.py:0
+msgid "Cut records cannot be deleted. They are part of the audit trail."
+msgstr "لا يمكن حذف سجلات القص. فهي جزء من سجل التدقيق."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__cut_count
+msgid "Cuts"
+msgstr "عمليات القص"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_search
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: grass_roll_management
+#: model:ir.model.fields.selection,name:grass_roll_management.selection__grass_roll__state__finished
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Finished"
+msgstr "منتهية"
+
+#. module: grass_roll_management
+#: model:ir.model,name:grass_roll_management.model_grass_roll
+msgid "Grass Roll"
+msgstr "لفافة عشب"
+
+#. module: grass_roll_management
+#: model:ir.model,name:grass_roll_management.model_grass_cut_line
+msgid "Grass Roll Cut Record"
+msgstr "سجل قص لفافة العشب"
+
+#. module: grass_roll_management
+#: model:ir.module.module,shortdesc:base.module_grass_roll_management
+msgid "Grass Roll Management"
+msgstr "إدارة لفائف العشب"
+
+#. module: grass_roll_management
+#: model:res.groups,name:grass_roll_management.group_grass_roll_manager
+msgid "Grass Roll Manager"
+msgstr "مدير لفائف العشب"
+
+#. module: grass_roll_management
+#: model:res.groups,name:grass_roll_management.group_grass_roll_user
+msgid "Grass Roll User"
+msgstr "مستخدم لفائف العشب"
+
+#. module: grass_roll_management
+#: model:ir.actions.act_window,name:grass_roll_management.action_grass_roll
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_roll_root
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_roll_sub
+msgid "Grass Rolls"
+msgstr "لفائف العشب"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__product_tmpl_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__product_tmpl_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__product_tmpl_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Grass Type"
+msgstr "نوع العشب"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order__has_grass_line
+msgid "Has Grass Line"
+msgstr "يحتوي على بند عشب"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__is_grass_product
+msgid "Is Grass Product"
+msgstr "منتج عشب"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Length"
+msgstr "الطول"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__roll_length
+msgid "Length per Roll (m)"
+msgstr "الطول لكل لفافة (م)"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__location_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__location_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__location_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Location"
+msgstr "الموقع"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__lot_id
+msgid "Lot/Serial"
+msgstr "الدفعة/الرقم التسلسلي"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Low (< 5m)"
+msgstr "منخفض (< 5 م)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_kanban
+msgid "m"
+msgstr "م"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_kanban
+msgid "m /"
+msgstr "م /"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Manual remaining length change: %.2f to %.2f by %s"
+msgstr "تغيير يدوي للطول المتبقي: من %.2f إلى %.2f بواسطة %s"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Mark Finished"
+msgstr "تعليم كمنتهية"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__min_usable_length
+msgid "Min Usable Length (m)"
+msgstr "الحد الأدنى للطول القابل للاستخدام (م)"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "New"
+msgstr "جديد"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/sale_order_line.py:0
+msgid "No available grass roll found for %s with at least %.2f meters remaining."
+msgstr "لم يتم العثور على لفافة عشب متاحة لـ %s يتبقى فيها %.2f متر على الأقل."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/sale_order_line.py:0
+msgid "No roll assigned for grass product %s."
+msgstr "لم يتم تعيين لفافة لمنتج العشب %s."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__notes
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__notes
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__notes
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+msgid "Notes"
+msgstr "ملاحظات"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__quantity
+msgid "Number of Rolls"
+msgstr "عدد اللفائف"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/wizard/roll_receive_wizard.py:0
+msgid "Number of rolls must be at least 1."
+msgstr "يجب أن يكون عدد اللفائف 1 على الأقل."
+
+#. module: grass_roll_management
+#: model:ir.model.fields.selection,name:grass_roll_management.selection__grass_roll__state__open
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Open"
+msgstr "مفتوحة"
+
+#. module: grass_roll_management
+#: model:ir.actions.act_window,name:grass_roll_management.action_grass_roll_open
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_roll_open
+msgid "Open Rolls"
+msgstr "اللفائف المفتوحة"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__original_length
+msgid "Original Length (m)"
+msgstr "الطول الأصلي (م)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Other"
+msgstr "أخرى"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_pending_quotation_length
+msgid "Pending Quotations (m)"
+msgstr "في عروض الأسعار المعلقة (م)"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_physical_available_length
+msgid "Physical Available (m)"
+msgstr "المتاح فعليًا (م)"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/sale_order_line.py:0
+msgid "Please enter a cut length for grass product %s."
+msgstr "يرجى إدخال طول القص لمنتج العشب %s."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/wizard/roll_cut_wizard.py:0
+msgid "Please select a roll."
+msgstr "يرجى اختيار لفافة."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__pos_order_id
+msgid "POS Order (optional)"
+msgstr "طلب نقطة البيع (اختياري)"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_practical_available_length
+msgid "Practical Available (m)"
+msgstr "المتاح عمليًا (م)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Product"
+msgstr "المنتج"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__product_id
+msgid "Product Variant (Type + Width)"
+msgstr "متغير المنتج (النوع + العرض)"
+
+#. module: grass_roll_management
+#: model:ir.actions.act_window,name:grass_roll_management.action_roll_receive_wizard
+msgid "Receive Grass Rolls"
+msgstr "استلام لفائف العشب"
+
+#. module: grass_roll_management
+#: model:ir.model,name:grass_roll_management.model_grass_roll_receive_wizard
+msgid "Receive Grass Rolls Wizard"
+msgstr "معالج استلام لفائف العشب"
+
+#. module: grass_roll_management
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_receive_rolls
+msgid "Receive Rolls"
+msgstr "استلام اللفائف"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+msgid "Reference (optional)"
+msgstr "المرجع (اختياري)"
+
+#. module: grass_roll_management
+#: model:ir.ui.menu,name:grass_roll_management.menu_grass_register_cut
+#: model:ir.actions.act_window,name:grass_roll_management.action_roll_cut_wizard
+msgid "Register Cut"
+msgstr "تسجيل القص"
+
+#. module: grass_roll_management
+#: model:ir.model,name:grass_roll_management.model_grass_roll_cut_wizard
+msgid "Register Grass Roll Cut"
+msgstr "تسجيل قص لفافة عشب"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__remaining_pct
+msgid "Remaining %"
+msgstr "النسبة المتبقية %"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__remaining_length
+msgid "Remaining (m)"
+msgstr "المتبقي (م)"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__remaining_length
+msgid "Remaining Length (m)"
+msgstr "الطول المتبقي (م)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_kanban
+msgid "Remaining:"
+msgstr "المتبقي:"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Reopen"
+msgstr "إعادة فتح"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__roll_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__roll_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_search
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_roll_cut_wizard_form
+msgid "Roll"
+msgstr "اللفافة"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+#: code:addons/grass_roll_management/wizard/roll_cut_wizard.py:0
+msgid "Roll %s has only %.2f m remaining. Cannot cut %.2f m."
+msgstr "تبقى في اللفافة %s فقط %.2f م. لا يمكن قص %.2f م."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll %s is already scrapped."
+msgstr "اللفافة %s مُتلفة بالفعل."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll %s is not open for cutting (status: %s)."
+msgstr "اللفافة %s غير مفتوحة للقص (الحالة: %s)."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll %s: remaining length (%.2f) cannot exceed original length (%.2f)."
+msgstr "اللفافة %s: لا يمكن أن يتجاوز الطول المتبقي (%.2f) الطول الأصلي (%.2f)."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll %s: remaining length cannot be negative."
+msgstr "اللفافة %s: لا يمكن أن يكون الطول المتبقي سالبًا."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll auto-finished. Remaining: %.2f m (below min usable: %.2f m)"
+msgstr "تم إنهاء اللفافة تلقائيًا. المتبقي: %.2f م (أقل من الحد الأدنى القابل للاستخدام: %.2f م)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_form
+msgid "Roll Impact"
+msgstr "التأثير على اللفافة"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/wizard/roll_receive_wizard.py:0
+msgid "Roll length must be positive."
+msgstr "يجب أن يكون طول اللفافة موجبًا."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll marked as finished."
+msgstr "تم تعليم اللفافة كمنتهية."
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__roll_name
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__name
+msgid "Roll Number"
+msgstr "رقم اللفافة"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll reopened."
+msgstr "تمت إعادة فتح اللفافة."
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Roll scrapped. Remaining length: %.2f m"
+msgstr "تم إتلاف اللفافة. الطول المتبقي: %.2f م"
+
+#. module: grass_roll_management
+#: model:uom.uom,name:grass_roll_management.uom_running_meter
+msgid "Running Meter"
+msgstr "متر طولي"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_form
+msgid "Sale"
+msgstr "البيع"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__sale_order_id
+msgid "Sale Order"
+msgstr "أمر البيع"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__sale_order_id
+msgid "Sale Order (optional)"
+msgstr "أمر البيع (اختياري)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_form
+msgid "Scrap Roll"
+msgstr "إتلاف اللفافة"
+
+#. module: grass_roll_management
+#: model:ir.model.fields.selection,name:grass_roll_management.selection__grass_roll__state__scrapped
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Scrapped"
+msgstr "مُتلفة"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__sale_order_line_id
+msgid "SO Line"
+msgstr "بند أمر البيع"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__state
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_suggested_roll_ids
+msgid "Suggested Rolls"
+msgstr "اللفائف المقترحة"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__total_cut_length
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_tree
+msgid "Total Cut (m)"
+msgstr "إجمالي القص (م)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_tree
+msgid "Total Original (m)"
+msgstr "إجمالي الأصلي (م)"
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_tree
+msgid "Total Remaining (m)"
+msgstr "إجمالي المتبقي (م)"
+
+#. module: grass_roll_management
+#: model:ir.module.module,summary:base.module_grass_roll_management
+msgid "Track artificial grass rolls, cuts, and remaining length"
+msgstr "تتبع لفائف العشب الصناعي وعمليات القص والطول المتبقي"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__product_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__product_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_cut_line_search
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Variant"
+msgstr "المتغير"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__product_id
+msgid "Variant (Type + Width)"
+msgstr "المتغير (النوع + العرض)"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/models/grass_roll.py:0
+msgid "Variant mismatch! SO line: %s, Roll: %s"
+msgstr "عدم تطابق المتغير! بند أمر البيع: %s، اللفافة: %s"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__warehouse_id
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__warehouse_id
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Warehouse"
+msgstr "المستودع"
+
+#. module: grass_roll_management
+#: model:product.attribute,name:grass_roll_management.product_attribute_width
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_search
+msgid "Width"
+msgstr "العرض"
+
+#. module: grass_roll_management
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_cut_line__width
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll__width
+#: model:ir.model.fields,field_description:grass_roll_management.field_sale_order_line__grass_width
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_cut_wizard__width
+#: model:ir.model.fields,field_description:grass_roll_management.field_grass_roll_receive_wizard__width
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_tree
+msgid "Width (m)"
+msgstr "العرض (م)"
+
+#. module: grass_roll_management
+#. odoo-python
+#: code:addons/grass_roll_management/wizard/roll_receive_wizard.py:0
+msgid "Width must be positive."
+msgstr "يجب أن يكون العرض موجبًا."
+
+#. module: grass_roll_management
+#: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_kanban
+msgid "Width:"
+msgstr "العرض:"
