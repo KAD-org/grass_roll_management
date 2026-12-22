@@ -258,7 +258,9 @@ msgstr "מ'"
 
 #. module: grass_roll_management
 #: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_kanban
-msgid "m /"
+msgid ""
+"m\n"
+"                                /"
 msgstr "מ' /"
 
 #. module: grass_roll_management
