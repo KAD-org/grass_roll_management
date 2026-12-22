@@ -636,3 +636,18 @@ msgstr "הרוחב חייב להיות חיובי."
 #: model_terms:ir.ui.view,arch_db:grass_roll_management.view_grass_roll_kanban
 msgid "Width:"
 msgstr "רוחב:"
+
+#. module: grass_roll_management
+#: model_terms:ir.actions.act_window,help:grass_roll_management.action_grass_cut_line
+msgid "No cuts recorded yet"
+msgstr "עדיין לא נרשמו חיתוכים"
+
+#. module: grass_roll_management
+#: model_terms:ir.actions.act_window,help:grass_roll_management.action_grass_roll
+msgid "No grass rolls yet"
+msgstr "אין עדיין גלילי דשא"
+
+#. module: grass_roll_management
+#: model_terms:ir.actions.act_window,help:grass_roll_management.action_grass_roll
+msgid "Use the \"Receive Rolls\" button or create rolls manually."
+msgstr "השתמש בכפתור \"קבלת גלילים\" או צור גלילים ידנית."
